@@ -1,0 +1,33 @@
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Article",
+      "headline": "Tiêu đề bài viết chuẩn SEO & GEO",
+      "description": "Mô tả ngắn gọn dưới 155 ký tự trả lời trực tiếp câu hỏi chính.",
+      "author": {
+        "@type": "Organization",
+        "name": "OneDay Software",
+        "url": "https://oneday.vn/"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "OneDay Software",
+        "url": "https://oneday.vn/"
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "Câu hỏi thường gặp số 1?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Câu trả lời súc tích từ 40–80 từ, tự đứng độc lập để AI dễ trích dẫn."
+          }
+        }
+      ]
+    }
+  ]
+}
